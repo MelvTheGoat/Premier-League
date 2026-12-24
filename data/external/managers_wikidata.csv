@@ -102,7 +102,7 @@ Chelsea,Luiz Felipe Scolari,2008-01-01,2009-01-01
 Chelsea,Guus Hiddink,2009-02-16,2009-05-31
 Chelsea,Carlo Ancelotti,2009-06-01,2011-05-22
 Chelsea,André Villas-Boas,2011-06-22,2012-03-04
-Chelsea,Rafa Benítez,2012-11-21,2013-05-27
+Chelsea,Rafael Benítez,2012-11-21,2013-05-27
 Chelsea,José Mourinho,2013-07-01,2015-12-17
 Chelsea,Guus Hiddink,2015-12-19,2016-05-15
 Chelsea,Antonio Conte,2016-07-01,2018-07-13
@@ -141,7 +141,7 @@ Everton,Sam Allardyce,2017-11-30,2018-05-16
 Everton,Marco Silva,2018-05-31,2019-12-05
 Everton,Duncan Ferguson,2019-12-05,2019-12-21
 Everton,Carlo Ancelotti,2019-12-21,2021-06-30
-Everton,Rafa Benítez,2021-06-30,2022-01-16
+Everton,Rafael Benítez,2021-06-30,2022-01-16
 Everton,Duncan Ferguson,2022-01-01,2022-01-01
 Everton,Frank Lampard,2022-01-31,2023-01-23
 Everton,Sean Dyche,2023-01-30,2025-01-09
@@ -218,15 +218,31 @@ Leicester City,Steve Cooper,2024-07-01,2024-11-24
 Leicester City,Ruud van Nistelrooy,2024-11-29,2025-06-27
 Leicester City,Martí Cifuentes,2025-07-15,2026-01-25
 Leicester City,Gary Rowett,2026-02-18,
-Liverpool,Bob Paisley,1974-01-01,1983-01-01
+Liverpool,William Edward Barclay,1892-03-15,1895-08-01
+Liverpool,John McKenna,1895-08-01,1896-07-27
+Liverpool,Tom Watson,1896-08-17,1915-05-06
+Liverpool,George Patterson,1918-09-18,1919-12-17
+Liverpool,David Ashworth,1919-12-17,1923-02-12
+Liverpool,Matt McQueen,1923-02-13,1928-02-15
+Liverpool,George Patterson,1928-03-01,1936-08-06
+Liverpool,George Kay,1936-08-06,1951-01-30
+Liverpool,Don Welsh,1951-03-05,1956-05-04
+Liverpool,Phil Taylor,1956-05-14,1959-11-17
+Liverpool,Bill Shankly,1959-12-01,1974-07-12
+Liverpool,Bob Paisley,1974-08-26,1983-07-01
+Liverpool,Joe Fagan,1983-07-02,1985-05-29
 Liverpool,Kenny Dalglish,1985-05-30,1991-02-21
-Liverpool,Rafa Benítez,2004-06-16,2010-06-03
+Liverpool,Ronnie Moran,1991-02-22,1991-04-15
+Liverpool,Graeme Souness,1991-04-16,1994-01-28
+Liverpool,Roy Evans,1994-01-31,1998-11-12
+Liverpool,Gérard Houllier,1998-07-16,2004-05-24
+Liverpool,Rafael Benítez,2004-06-16,2010-06-03
 Liverpool,Roy Hodgson,2010-07-01,2011-01-08
 Liverpool,Kenny Dalglish,2011-01-08,2012-05-16
 Liverpool,Brendan Rodgers,2012-06-01,2015-10-04
-Liverpool,Jürgen Klopp,2015-10-08,2024-05-19
+Liverpool,Jürgen Klopp,2015-10-08,2024-05-31
 Liverpool,Arne Slot,2024-06-01,2026-05-30
-Liverpool,Andoni Iraola,2026-06-04,
+Liverpool,Andoni Iraola,2026-06-04,http://www
 Luton Town,Sam Bartram,1960-01-01,1962-01-01
 Luton Town,Paul Buckle,2012-01-01,2013-01-01
 Luton Town,Nathan Jones,2016-01-01,2019-01-01
@@ -279,7 +295,7 @@ Newcastle United,Steve Clarke,1999-01-01,1999-01-01
 Newcastle United,Glenn Roeder,2006-02-02,2007-05-06
 Newcastle United,Kevin Keegan,2008-01-16,2008-09-04
 Newcastle United,Steve McClaren,2015-06-10,2016-03-11
-Newcastle United,Rafa Benítez,2016-03-11,2019-06-30
+Newcastle United,Rafael Benítez,2016-03-11,2019-06-30
 Newcastle United,Steve Bruce,2019-07-17,2022-06-30
 Newcastle United,Graeme Jones,2021-01-01,2021-01-01
 Newcastle United,Eddie Howe,2021-11-08,2026-07-30
